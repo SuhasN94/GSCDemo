@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "sha": "01e32ed55ae17e5d4315d68ab5520a2f57d97230",
+  "short": "01e32ed",
+  "platform": "windows",
+  "repo": "SuhasN94/GSCDemo",
+  "pages_url": "https://SuhasN94.github.io/GSCDemo",
+  "dash_url": "https://SuhasN94.github.io/GSCDemo/",
+  "labview_version": "2026",
+  "commit": {
+   "message": "Merge 8aef882f1b65fd313d5dec2f810bb8584ecf28cb into 9f2073afb397a35b6d8d59533803bc4e621c55e5",
+   "author": "Suhas Nanjundaswamy",
+   "date": "2026-12-01T01:08:18+05:30"
+  },
+  "generated_utc": "2026-11-30 19:53 UTC",
+  "spdx_version": "Unknown",
+  "created": ""
+ },
+ "summary": {
+  "total_packages": 0
+ },
+ "platforms": [
+  {
+   "id": "windows",
+   "url": null
+  },
+  {
+   "id": "linux",
+   "url": "linux/results.json"
+  }
+ ],
+ "packages": [],
+ "tooling": {
+  "missing": []
+ }
+}
