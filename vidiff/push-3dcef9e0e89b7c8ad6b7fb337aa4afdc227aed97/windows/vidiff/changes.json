@@ -1,0 +1,15 @@
+{
+  "platform": "windows",
+  "files": [
+    {
+      "file": "SampleVIs/Divide.vi",
+      "type": "modified",
+      "report": "SampleVIs-Divide.vi/index.html"
+    },
+    {
+      "file": "SampleVIs/Subtract.vi",
+      "type": "modified",
+      "report": "SampleVIs-Subtract.vi/index.html"
+    }
+  ]
+}
