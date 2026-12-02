@@ -1,0 +1,10 @@
+{
+  "platform": "linux",
+  "files": [
+    {
+      "file": "SampleVIs/Divide.vi",
+      "type": "modified",
+      "report": "SampleVIs-Divide.vi/index.html"
+    }
+  ]
+}
